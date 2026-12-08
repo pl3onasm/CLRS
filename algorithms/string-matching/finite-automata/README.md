@@ -19,13 +19,13 @@ The ${\color{mediumorchid}\text{transition function }\delta}$ is defined in term
 <br/>
 
 $$
-{\color{darkslateblue}\boxed{\space \large
-\begin{align*}
+{\color{darkslateblue}\boxed{
+\begin{aligned}
 {\color{mediumorchid}\space \delta(q,a)}
 &{\color{peru} \space = \space \sigma(P_qa)}\\
 &{\color{rosybrown} \space = \max \lbrace k \space:\space 0 \leq k \leq m \land P_k \sqsupset P_qa \rbrace}
-\end{align*}
-\space}}
+\end{aligned}
+}}
 $$
 
 <br/>
